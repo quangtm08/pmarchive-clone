@@ -8,6 +8,12 @@
     --color-bg: #000;
     --color-text-main: #F8F6F5;
     --color-text-dim: #878787;
+    --color-text-yellow: #FFC56F;
+    --color-text-green: #C4EB9D;
+    --color-text-blue: #6FDCFF;
+    --color-text-purple: #8D7BFF;
+
+
     --font-s: 0.85rem;
     --font-l: 1.25rem;
     --font-xl: 2.5rem;
@@ -15,6 +21,8 @@
     --spacing-m: 4rem;
     --spacing-l: 8rem;
     --gap: var(--spacing-s);
+
+
 }
 
 html{
@@ -24,12 +32,20 @@ html{
     line-height: 1.5rem;
 
     box-sizing: border-box;
+
+    scroll-behavior: smooth;
 }
 
 body {
     padding: var(--spacing-s);
     margin: 0;
 }
+
+main{
+    display: flex;
+}
+
+
 
 p{
     margin: 0;
@@ -76,6 +92,13 @@ nav, nav li, nav a{
     list-style-type: none;
 }
 
+.nav{
+    padding-top: var(--spacing-s);
+    position: sticky;
+    align-self: flex-start;
+    top: 5px;
+}
+
 nav p{
     font-weight: normal;
 }
@@ -89,6 +112,99 @@ nav a:hover{
     transition-duration: 200ms;
 }
 
+
+
+
 .nav{
-    width: calc((100% - var(--spacing-s)*2)/3);;
+    flex: 1;
+    margin-right: var(--spacing-s);
+}
+
+.article-section{
+    flex: 2;
+}
+
+section{
+    margin-bottom: var(--spacing-l);
+}
+
+.article-section h2{
+    font-size: var(--font-xl);
+    color: var(--color-text-main);
+    font-weight: 400;
+    max-width: 8em;
+    line-height: 1.1;
+    margin: 0;
+    padding: var(--spacing-s) 0;
+}
+
+
+.article-section a{
+    text-decoration: none;
+    font-size: var(--font-l);
+    font-weight: 400;
+    color: var(--color-text-main);
+    line-height: 1.25;
+
+    padding-right: var(--spacing-s);
+}
+
+.article-section ul{
+    padding: 0;
+    margin: 0;
+}
+
+.article-section li{
+    display: flex;
+    color: white;
+
+    border-top: solid var(--color-text-dim) 1px;
+
+    padding: var(--spacing-s) 0 0 0;
+    margin: 0 0 var(--spacing-m) 0;
+
+}
+
+.article-section .part{
+    color: var(--color-text-dim);
+}
+
+.article-section li > div{
+    flex: 1;
+}
+
+blockquote{
+    font-size: var(--font-s);
+    color: var(--color-text-dim);
+    margin: 0;
+}
+
+.article-section blockquote svg *{
+    fill: #333;
+}
+
+.article-section blockquote svg{
+    width: 1.5em;
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+
+
+/* Highlight */
+.guide-to-startup h2, .guide-to-startup span.title:hover {
+    color: var(--color-text-yellow);
+    transition-duration: 200ms;
+}
+
+
+
+.other-startup-essentials h2, .other-startup-essentials span.title:hover{
+    color: var(--color-text-green);
+    transition-duration: 200ms;
+}
+
+.additional-pmarca-guides h2, .additional-pmarca-guides span.title:hover{
+    color: var(--color-text-blue);
+    transition-duration: 200ms;
 }
